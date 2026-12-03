@@ -1,33 +1,64 @@
-# Viksit Garg
+<p align="center">
+  <img src="assets/profile-banner.webp" width="100%" alt="Viksit Garg — Applied AI, Robotics, Developer tools. A rover follows a mint route through a miniature city." />
+</p>
 
-**Applied AI · Robotics & embedded systems · Developer tools**
+<p align="center">
+  <strong>I build AI systems you can drive, test, and inspect.</strong>
+</p>
 
-I build systems that connect model outputs to software and hardware. My projects include a voice-controlled city simulator, an ESP32 voice assistant, and a translation lab that checks whether critical facts survive translation.
+<p align="center">
+  <a href="https://viksit-dev.xyz"><strong>Portfolio ↗</strong></a>
+  &nbsp;·&nbsp; <a href="#featured-build">Featured build</a>
+  &nbsp;·&nbsp; <a href="#project-index">Project index</a>
+  &nbsp;·&nbsp; <a href="#research-and-results">Research and results</a>
+</p>
 
-[Portfolio ↗](https://viksit-dev.xyz)
+## Featured build
 
-## Featured projects
+### [WORLDCRAFT ↗](https://github.com/VIKSIT-GARG/worldcraft)
 
-| Project | What it does |
+Build a city by voice, send an ambulance, then close a road and watch the rescue plan change. WORLDCRAFT runs alternative routes side by side and brings robot digital twins into the same workspace.
+
+<a href="https://github.com/VIKSIT-GARG/worldcraft">
+  <img src="assets/worldcraft.jpg" width="100%" alt="WORLDCRAFT compares three simulated ambulance routes. The original takes 40 seconds, the road closure takes 90, and repositioning the ambulance cuts it to 25." />
+</a>
+
+**Voice &amp; routing** &nbsp; `Sarvam` &nbsp; `Gemini` &nbsp; `FastAPI` &nbsp; `Three.js` &nbsp; `Cyberwave`
+
+## From the workbench
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/VIKSIT-GARG/seiza"><img src="assets/seiza.webp" width="100%" alt="Seiza’s moonlit CachyOS desktop with the Noctalia bar and workspace controls" /></a>
+      <h3><a href="https://github.com/VIKSIT-GARG/seiza">Seiza ↗</a></h3>
+      <p>A celestial Linux workstation built on CachyOS, Niri, and Noctalia.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/VIKSIT-GARG/fishathon"><img src="assets/panelcast.jpg" width="100%" alt="PanelCast’s interface for turning a sketch into an audio drama" /></a>
+      <h3><a href="https://github.com/VIKSIT-GARG/fishathon">PanelCast ↗</a></h3>
+      <p>Turn a sketch into an original audio drama using Gemini and Fish Audio.</p>
+    </td>
+  </tr>
+</table>
+
+## Project index
+
+| Area | Selected work |
 | :--- | :--- |
-| **[WORLDCRAFT](https://github.com/VIKSIT-GARG/worldcraft)** | Create 3D cities by voice, dispatch ambulances, and compare how road closures affect rescue times. Includes a robotics workshop with digital twins. |
-| **[SHIPWRIGHT](https://github.com/VIKSIT-GARG/SHIPWRIGHT)** | Turn a GitHub issue into a tested patch from the terminal. Uses isolated Git worktrees, records test evidence, and asks for approval before publishing. |
-| **[HoloAI](https://github.com/VIKSIT-GARG/HoloAI-ESP32-S3)** | An ESP32-S3 voice assistant with standalone speech commands and an optional FastAPI/Gemini backend. The device responds through a display, RGB LED, and buzzer. |
-| **[Telephone Lab](https://github.com/VIKSIT-GARG/Telephone-lab)** | A translation studio for ten Indian-language targets that checks whether dates, quantities, and negations survive translation. |
-| **[SemPointer](https://github.com/VIKSIT-GARG/Sempointer)** | Research on selective context retrieval for LLMs, with benchmarks that measure the tradeoff between active tokens and answer quality. |
-| **[PromptShield](https://github.com/VIKSIT-GARG/prompt-shield)** | A defensive gateway that scores suspicious instructions in prompts, documents, and images before forwarding requests to a model. |
+| **Embedded AI** | [HoloAI](https://github.com/VIKSIT-GARG/HoloAI-ESP32-S3) puts a voice assistant on an ESP32-S3. [Talk2Car](https://github.com/VIKSIT-GARG/talk2car-ai_VLM) drives a robot car from natural-language instructions and camera frames. |
+| **Developer tools** | [SHIPWRIGHT](https://github.com/VIKSIT-GARG/SHIPWRIGHT) turns issues into tested patches in isolated worktrees. **AccessPatch** records browser accessibility findings and verifies reviewed repairs. |
+| **Language & safety** | [Telephone Lab](https://github.com/VIKSIT-GARG/Telephone-lab) checks whether dates, numbers, and negations survive translation. [PromptShield](https://github.com/VIKSIT-GARG/prompt-shield) screens inputs for prompt injection. |
+| **Research tools** | [SemPointer](https://github.com/VIKSIT-GARG/Sempointer) benchmarks selective LLM context retrieval. [NegationScope](https://github.com/VIKSIT-GARG/Negation) tests whether visual models respect negative constraints. |
+| **Operations** | [RotorWatch](https://github.com/VIKSIT-GARG/rotorwatch) tracks parts availability. [BeforeCall](https://github.com/VIKSIT-GARG/BeforeCall) builds cited meeting briefs. [Food Traceability Graph](https://github.com/VIKSIT-GARG/food-traceability-graph) traces food recalls in Neo4j. |
+| **Linux desktop** | [CachyOS Rice / GlassGit](https://github.com/VIKSIT-GARG/CachyOS-Rice-glassGit) is a glass-themed Wayland setup. [WayVibes](https://github.com/VIKSIT-GARG/wayvibes) brings typing sounds to Noctalia. |
 
-## More projects
+## Research and results
 
-| Area | Projects |
-| :--- | :--- |
-| **Applied AI** | [BeforeCall](https://github.com/VIKSIT-GARG/BeforeCall) builds sourced meeting briefs. [PanelCast](https://github.com/VIKSIT-GARG/fishathon) turns a sketch into an audio drama. |
-| **Robotics & operations** | [Talk2Car](https://github.com/VIKSIT-GARG/talk2car-ai_VLM) uses vision and natural language to control a robot car. [RotorWatch](https://github.com/VIKSIT-GARG/rotorwatch) tracks robotics parts and keeps a record of stock and price changes. |
-| **Graph systems** | [Food Traceability Graph](https://github.com/VIKSIT-GARG/food-traceability-graph) traces an ingredient recall through kitchens, dishes, and customer orders in Neo4j. |
-| **Linux desktop** | [Seiza](https://github.com/VIKSIT-GARG/seiza) is a CachyOS workstation toolkit. [CachyOS Rice / GlassGit](https://github.com/VIKSIT-GARG/CachyOS-Rice-glassGit) is a separate glass-themed desktop configuration. [WayVibes](https://github.com/VIKSIT-GARG/wayvibes) integrates typing sounds into Noctalia. |
+> **Rank 1,800 · Amazon ML Challenge 2026**
+>
+> Matched company records across writing systems using candidate retrieval and stacked LightGBM models.
 
-## Research and engineering highlights
-
-- **Amazon ML Challenge 2026 · Rank 1,800.** Built a business entity resolution pipeline that matches company records across scripts using candidate retrieval and stacked LightGBM models.
-- **AccessPatch.** Built a React accessibility repair workspace that records keyboard and axe findings, presents proposed changes for review, and reruns the same checks after approval.
-- **[NegationScope](https://github.com/VIKSIT-GARG/Negation).** Builds matched positive and negative prompts to evaluate whether visual models respect constraints such as “without a ball.”
+<p align="center">
+  <a href="https://viksit-dev.xyz"><strong>viksit-dev.xyz ↗</strong></a>
+</p>
