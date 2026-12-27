@@ -5,7 +5,7 @@
 <a href="https://github.com/VIKSIT-GARG/cyberwave-cohort">rehearsal</a>      simulated robot arm that practises its own fixes
 <a href="https://github.com/VIKSIT-GARG/worldcraft">worldcraft</a>     build a 3D city by voice, stress-test ambulances
 <a href="https://github.com/VIKSIT-GARG/Telephone-lab">telephone-lab</a>  do the facts survive ten Indian languages?
-<a href="https://github.com/VIKSIT-GARG/Sempointer">sempointer</a>     13x fewer tokens on LongBench, at some accuracy
+<a href="https://github.com/VIKSIT-GARG/Sempointer">sempointer</a>     13x fewer tokens on LongBench, with an accuracy cost
 <a href="https://github.com/VIKSIT-GARG/SHIPWRIGHT">shipwright</a>     GitHub issue in, tested patch out
 <a href="https://github.com/VIKSIT-GARG/HoloAI-ESP32-S3">holoai</a>         voice assistant on an ESP32-S3
 <a href="https://github.com/VIKSIT-GARG/prompt-shield">prompt-shield</a>  scans for prompt injection before the LLM sees it
