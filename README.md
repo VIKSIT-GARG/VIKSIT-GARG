@@ -1,23 +1,22 @@
-### Viksit Garg
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg" />
+  <img src="assets/name-light.svg" width="100%" alt="Viksit Garg" />
+</picture>
 
-AI/ML student in Delhi. I build AI systems, robots, and Linux tools.
+I build AI that has to deal with the physical world: robot arms, microcontrollers, city traffic. I'm an AI/ML student in Delhi and a former research intern at DRDO's Young Scientist Laboratory for AI.
 
-**Projects**
+**[Rehearsal](https://github.com/VIKSIT-GARG/cyberwave-cohort)**<br />
+A simulated robot arm that notices a failed pick, practises several fixes in a digital twin, then uses the best one.
 
-- [Rehearsal](https://github.com/VIKSIT-GARG/cyberwave-cohort): a robot arm that practises its fix in a digital twin before trying it for real
-- [Worldcraft](https://github.com/VIKSIT-GARG/worldcraft): a 3D city you build by voice to test ambulance routing
-- [Shipwright](https://github.com/VIKSIT-GARG/SHIPWRIGHT): turns a GitHub issue into a tested patch, from the terminal
-- [Telephone Lab](https://github.com/VIKSIT-GARG/Telephone-lab): checks which facts survive translation across Indian languages
-- [HoloAI](https://github.com/VIKSIT-GARG/HoloAI-ESP32-S3): a local-first voice assistant on an ESP32-S3
-- [PromptShield](https://github.com/VIKSIT-GARG/prompt-shield): scans prompts for injection before they reach an LLM
+**[Worldcraft](https://github.com/VIKSIT-GARG/worldcraft)**<br />
+Build a 3D city by voice, in Hindi, Hinglish or English, then close a road and see if the ambulance still makes it.
 
-**Research**
+**[Telephone Lab](https://github.com/VIKSIT-GARG/Telephone-lab)**<br />
+Translates urgent messages into ten Indian languages and checks that deadlines, quantities and phone numbers survive.
 
-- [SemPointer](https://github.com/VIKSIT-GARG/Sempointer): selective context expansion for language models, accepted at IMPACT 2026
-- [NegationScope](https://github.com/VIKSIT-GARG/Negation): tests whether visual models understand "not", following my internship at DRDO's Young Scientist Laboratory for AI
+**[SemPointer](https://github.com/VIKSIT-GARG/Sempointer)**<br />
+Paper accepted at IMPACT 2026. Gives a model about 13× fewer tokens than full context on LongBench, and measures the accuracy that costs.
 
-**Open source**
+Merged upstream in [astroplan](https://github.com/astropy/astroplan/pull/708), [typecode](https://github.com/aboutcode-org/typecode/commit/19c96a9) and [Noctalia](https://github.com/noctalia-dev/community-plugins/pull/1230).
 
-- Merged in [astroplan](https://github.com/astropy/astroplan/pull/708), [typecode](https://github.com/aboutcode-org/typecode/commit/19c96a9), and [Noctalia community plugins](https://github.com/noctalia-dev/community-plugins/pull/1230)
-
-[Website](https://viksit-dev.xyz) · [LinkedIn](https://linkedin.com/in/viksit-garg)
+[viksit-dev.xyz](https://viksit-dev.xyz) · [LinkedIn](https://linkedin.com/in/viksit-garg)
